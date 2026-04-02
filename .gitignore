@@ -1,0 +1,25 @@
+
+# Compiled binaries
+compiler.exe
+*.o
+*.exe
+
+# Python files
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Input and temporary files
+input.c
+input/user_input.c
+
+# Output and results
+output/
+checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
